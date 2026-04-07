@@ -1,16 +1,86 @@
-# React + Vite
+📝 Todo App (React + Context API)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and powerful Todo Application built using React, Context API, and LocalStorage.
+This app allows users to manage their daily tasks efficiently.
 
-Currently, two official plugins are available:
+🚀 Features
+Add new todos
+Edit existing todos
+Mark todos as completed
+Delete todos
+Data saved in LocalStorage (persists after refresh)
+Fast and responsive UI
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🛠️ Tech Stack
 
-## React Compiler
+React JS
+Context API (Global State Management)
+React Hooks
+useState
+useEffect
+useContext
+Tailwind CSS (for styling)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+📂 Project Structure
+src/
+│
+├── components/
+│   ├── TodoForm.jsx
+│   └── TodoItem.jsx
+│
+├── context/
+│   └── index.js
+│
+├── App.js
+└── main.jsx
 
-## Expanding the ESLint configuration
+🧠 How It Works
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Context API
+Stores todos globally
+Provides functions:
+addTodo
+updateTodo
+deleteTodo
+toggleChecked
+TodoForm
+Takes user input
+Adds new todo
+TodoItem
+Displays each todo
+Handles edit, delete, and toggle actions
+LocalStorage
+Saves todos automatically
+Loads data on app start
+⚙️ Installation & Setup
+1️⃣ Clone the repository
+git clone https://github.com/your-username/todo-app.git
+2️⃣ Navigate to project
+cd todo-app
+3️⃣ Install dependencies
+npm install
+4️⃣ Run the app
+npm run dev
+
+🎯 Learning Outcomes
+
+Through this project, I learned:
+
+React component structure
+State management using Context API
+Handling forms in React
+CRUD operations
+LocalStorage integration
+
+Future Improvements
+ Search todos
+ Dark mode
+ Add due dates
+ Categories / filters
+ Contributing
+
+Contributions are welcome!
+Feel free to fork this repo and submit a pull request.
+
+Author:
+Ahsan Mudassar
